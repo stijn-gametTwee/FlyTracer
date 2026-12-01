@@ -127,6 +127,7 @@ target_compile_definitions(FlyTracerEngine PRIVATE
     FLYTRACER_GLSLC="${Vulkan_GLSLC_EXECUTABLE}"
     FLYTRACER_SHADER_SOURCE_DIR="${PROJECT_SOURCE_DIR}/engine/shaders"
     FLYTRACER_ENGINE_INCLUDE_DIR="${PROJECT_SOURCE_DIR}/engine/include"
+        _CRT_SECURE_NO_WARNINGS
 )
 set_target_properties(FlyTracerEngine PROPERTIES OUTPUT_NAME flytracer_engine)
 
