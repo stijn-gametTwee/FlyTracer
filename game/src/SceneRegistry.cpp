@@ -4,6 +4,8 @@
 #include <algorithm>
 #include <iostream>
 
+#include "MainScene.h"
+
 namespace {
 
 template<typename SceneType>
@@ -13,8 +15,9 @@ std::unique_ptr<GameScene> create(const std::string& resourceDir) {
 
 // A new scene only needs a line here (and its .cpp in CMakeLists.txt)
 constexpr SceneEntry kScenes[]{
-    {"testbox", create<TestBoxScene>},
-    {"debug", create<DebugDemoScene>},
+   // {"testbox", create<TestBoxScene>},
+   // {"debug", create<DebugDemoScene>},
+    {"main", create<MainScene>},
 };
 
 } // anonymous namespace

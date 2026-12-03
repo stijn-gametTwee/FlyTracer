@@ -138,6 +138,7 @@ set(GAME_SCENE_SOURCES
     game/src/SceneRegistry.cpp
     game/src/TestBoxScene.cpp
     game/src/DebugDemoScene.cpp
+        game/src/MainScene.cpp
 )
 add_executable(${PROJECT_NAME} game/src/main.cpp ${GAME_SCENE_SOURCES})
 target_include_directories(${PROJECT_NAME} PRIVATE game/include)
